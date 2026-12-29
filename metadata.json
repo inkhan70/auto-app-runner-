@@ -1,0 +1,6 @@
+{
+  "name": "Prism App",
+  "description": "Android application with a custom adaptive icon and automated GitHub Actions APK build workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

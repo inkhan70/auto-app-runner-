@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Smart App Scheduler</string>
+    <string name="scheduler_title">Smart App Scheduler</string>
+    <string name="tab_schedules">Schedules</string>
+    <string name="tab_calendar">Calendar</string>
+    <string name="tab_activity">Activity</string>
+    <string name="action_add_schedule">New schedule</string>
+    <string name="action_edit_schedule">Edit schedule</string>
+    <string name="action_delete_schedule">Delete schedule</string>
+    <string name="action_stop_ringing">Stop</string>
+    <string name="action_open_app">Open App</string>
+    <string name="action_snooze">Snooze 5m</string>
+    <string name="action_save">Save schedule</string>
+    <string name="action_test_alert">Test sound</string>
+    <string name="empty_schedules_title">No schedules yet</string>
+    <string name="empty_schedules_subtitle">Tap + to pick an app, days on the calendar, end date, and alarm ringtone.</string>
+    <string name="empty_history_title">No alarm activity yet</string>
+    <string name="empty_history_subtitle">Triggers, ringtone alerts, snoozes, and test runs will appear here.</string>
+    <string name="permission_banner_exact">Exact alarms are off. Grant access for on-the-minute ringtones.</string>
+    <string name="permission_banner_notifications">Notifications are disabled. Enable them to see alerts and stop controls.</string>
+    <string name="default_ringtone_label">Default alarm tone</string>
+    <string name="silent_ringtone_label">Silent (notification only)</string>
+    <string name="auto_close_access_description">Presses the Home button when your auto-close timer ends. It only checks which app is in front. It does not read your screen, and nothing leaves your device.</string>
+</resources>
