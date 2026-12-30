@@ -13,7 +13,7 @@ android {
         applicationId = "com.example.smartappscheduler"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
+        versionCode = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
         versionName = "1.0.0"
     }
 
@@ -31,11 +31,22 @@ android {
             keyAlias = "androiddebugkey"
             keyPassword = "android"
         }
+        System.getenv("KEYSTORE_PATH")?.let { path ->
+            create("releaseConfig") {
+                storeFile = file(path)
+                storePassword = System.getenv("STORE_PASSWORD")
+                keyAlias = System.getenv("KEY_ALIAS")?.takeIf { it.isNotBlank() } ?: "upload"
+                keyPassword = System.getenv("KEY_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
         debug {
             signingConfig = signingConfigs.getByName("debugConfig")
+        }
+        release {
+            signingConfig = signingConfigs.findByName("releaseConfig")
         }
     }
 }
